@@ -40,3 +40,8 @@ Thumbs.db
 coverage/
 .coverage
 htmlcov/
+
+# 自動売買システム（trader）
+data/cache/
+data/state/
+logs/
